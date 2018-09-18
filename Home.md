@@ -6,7 +6,7 @@ Monitor device events using QRadar
 
 # Short Description
 
-Demonstrates the methodology to monitor device events with an integration between QRadar and Watson IoT Platform. 
+Demonstrates a methodology to monitor device events with an integration between QRadar and Watson IoT Platform. 
 
 # Offering Type
 
